@@ -1,0 +1,32 @@
+{
+  "bgQuality": 32,
+  "spriteColors": 256,
+  "categories": {
+    "sd": {
+      "count": 17,
+      "bytes": 261494
+    },
+    "bg": {
+      "count": 44,
+      "bytes": 390928
+    },
+    "ev": {
+      "count": 371,
+      "bytes": 3691378
+    },
+    "cg": {
+      "count": 9,
+      "bytes": 55818
+    },
+    "fg_body": {
+      "count": 120,
+      "bytes": 1956958
+    },
+    "fg_face": {
+      "count": 522,
+      "bytes": 1385876
+    }
+  },
+  "totalCount": 1085,
+  "totalBytes": 7744314
+}

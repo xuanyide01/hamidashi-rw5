@@ -1,0 +1,10 @@
+<script>
+export default {
+  onCreate() {
+    console.info('Hamidashi ReRecall RW5 application created');
+  },
+  onDestroy() {
+    console.info('Hamidashi ReRecall RW5 application destroyed');
+  },
+};
+</script>

@@ -1,0 +1,10 @@
+<script>
+export default {
+  onCreate() {
+    console.info('Hamidashi Totsu RW5 application created');
+  },
+  onDestroy() {
+    console.info('Hamidashi Totsu RW5 application destroyed');
+  },
+};
+</script>

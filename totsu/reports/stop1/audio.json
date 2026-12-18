@@ -1,0 +1,25 @@
+{
+  "tracks": [
+    {
+      "id": "title-bgm",
+      "title": "标题曲 (bgm37)",
+      "archiveSource": "sound\\bgm\\bgm37.ogg",
+      "path": "/common/title-bgm.opus",
+      "bitrate": "40k",
+      "durationMs": 92160,
+      "sourceBytes": 2086347,
+      "bytes": 444722
+    },
+    {
+      "id": "opening-bgm",
+      "title": "OP 主题曲 (movie/o4p6jwsag.wmv)",
+      "archiveSource": "movie/o4p6jwsag.wmv",
+      "path": "/common/opening-bgm.opus",
+      "bitrate": "40k",
+      "durationMs": 92600,
+      "sourceBytes": 172740450,
+      "bytes": 433791
+    }
+  ],
+  "totalBytes": 878513
+}

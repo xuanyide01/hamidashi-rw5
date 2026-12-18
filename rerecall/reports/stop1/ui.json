@@ -1,0 +1,17 @@
+{
+  "logoBytes": 54831,
+  "titleBgCount": 1,
+  "titleBgBytes": 111734,
+  "chromeAssets": {
+    "title-lower-bg.jpg": 1826,
+    "panel-bg.jpg": 1795,
+    "dialogue-bg.png": 1028,
+    "choice-bar.png": 1608,
+    "choice-bar-active.png": 1605,
+    "btn/start.png": 1395,
+    "btn/cont.png": 1454,
+    "btn/extra.png": 1384,
+    "btn/config.png": 1331
+  },
+  "totalBytes": 179991
+}

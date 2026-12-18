@@ -1,0 +1,28 @@
+{
+  "file": "com.antigravity.hamidashi.rerecall.rw5.debug.0.1.0.rpk",
+  "version": "0.1.0",
+  "bytes": 18906913,
+  "expandedBytes": 19860530,
+  "entries": 1969,
+  "sha256": "97ef6fd1b7d984220d65e7f84e13ba98fe0878732a387808475ba387a32b7ff3",
+  "certificateSha256": "4e8e1ee24968b0dad6d0956a7e14d848b38b22a203f39c389a45d8737bdc4585",
+  "zipCRCValid": true,
+  "outerSignatureValid": true,
+  "innerSignatureValid": true,
+  "allFileDigestsValid": true,
+  "signedFiles": 1913,
+  "commonFilesMatchSource": true,
+  "decodedImages": 1833,
+  "fontCoverageStrings": 26804,
+  "fontMissingGlyphs": 0,
+  "fontCffSubroutines": 0,
+  "circularIcon": true,
+  "opusHeadersValid": true,
+  "galleryTabs": [
+    [
+      "rir",
+      16
+    ]
+  ],
+  "physicalDeviceTested": false
+}

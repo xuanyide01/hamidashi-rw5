@@ -1,0 +1,44 @@
+{
+  "file": "com.antigravity.hamidashi.totsu.rw5.debug.0.1.0.rpk",
+  "version": "0.1.0",
+  "bytes": 23162609,
+  "expandedBytes": 25522158,
+  "entries": 3153,
+  "sha256": "ab3650fbbc382db21116183be72de2af16d6d333f6bc1ce0a64b4cfafa0e86e8",
+  "certificateSha256": "4e8e1ee24968b0dad6d0956a7e14d848b38b22a203f39c389a45d8737bdc4585",
+  "zipCRCValid": true,
+  "outerSignatureValid": true,
+  "innerSignatureValid": true,
+  "allFileDigestsValid": true,
+  "signedFiles": 3098,
+  "commonFilesMatchSource": true,
+  "decodedImages": 2870,
+  "fontCoverageStrings": 75059,
+  "fontMissingGlyphs": 0,
+  "fontCffSubroutines": 0,
+  "circularIcon": true,
+  "opusHeadersValid": true,
+  "galleryTabs": [
+    [
+      "ame",
+      21
+    ],
+    [
+      "hiy",
+      16
+    ],
+    [
+      "kan",
+      14
+    ],
+    [
+      "asu",
+      14
+    ],
+    [
+      "shi",
+      14
+    ]
+  ],
+  "physicalDeviceTested": false
+}

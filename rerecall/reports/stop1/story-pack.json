@@ -1,0 +1,8 @@
+{
+  "nodes": 53,
+  "chunks": 71,
+  "totalBytes": 1146690,
+  "maxChunkBytes": 28644,
+  "chunkCapBytes": 28672,
+  "withinCap": true
+}

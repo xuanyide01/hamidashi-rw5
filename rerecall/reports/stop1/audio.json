@@ -1,0 +1,25 @@
+{
+  "tracks": [
+    {
+      "id": "title-bgm",
+      "title": "标题曲 (bgm99)",
+      "archiveSource": "sound\\bgm\\bgm99.ogg",
+      "path": "/common/title-bgm.opus",
+      "bitrate": "40k",
+      "durationMs": 76060,
+      "sourceBytes": 3789839,
+      "bytes": 345364
+    },
+    {
+      "id": "opening-bgm",
+      "title": "莉莉子 OP 主题曲 (movie/d1e86u7ftq.dat)",
+      "archiveSource": "movie/d1e86u7ftq.dat",
+      "path": "/common/opening-bgm.opus",
+      "bitrate": "40k",
+      "durationMs": 99400,
+      "sourceBytes": 106187687,
+      "bytes": 572190
+    }
+  ],
+  "totalBytes": 917554
+}

@@ -1,0 +1,59 @@
+{
+  "capBytes": 25000000,
+  "entryCap": 4100,
+  "breakdown": {
+    "backgrounds": {
+      "count": 46,
+      "bytes": 392790
+    },
+    "eventCGs": {
+      "count": 371,
+      "bytes": 3691378
+    },
+    "sdCGs": {
+      "count": 17,
+      "bytes": 261494
+    },
+    "otherCGs": {
+      "count": 9,
+      "bytes": 55818
+    },
+    "spriteBodies": {
+      "count": 120,
+      "bytes": 1956958
+    },
+    "spriteFaces": {
+      "count": 522,
+      "bytes": 1385876
+    },
+    "uiAssetsAndLogo": {
+      "count": 11,
+      "bytes": 203743
+    },
+    "storyAndGraphRaw": {
+      "count": 74,
+      "bytes": 1222665,
+      "estimatedZipBytes": 489066
+    },
+    "subsetFont": {
+      "count": 1,
+      "bytes": 615868
+    },
+    "titleBgm": {
+      "count": 1,
+      "bytes": 345364
+    },
+    "openingVideoAndAudio": {
+      "count": 739,
+      "bytes": 9639339
+    },
+    "estimatedCodeAndZipOverhead": {
+      "bytes": 320000
+    }
+  },
+  "estimatedRawTotalBytes": 20091293,
+  "estimatedZipTotalBytes": 19357694,
+  "estimatedEntries": 1936,
+  "withinByteCapEst": true,
+  "withinEntryCap": true
+}

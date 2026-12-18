@@ -1,0 +1,30 @@
+{
+  "sourceScript": "system/ui/title.lua + system/table/list_windows.tbl + system/table/list_windows_ja.tbl",
+  "originalFlags": {
+    "g.ame": "和泉天梨线通关标记",
+    "g.hiy": "和泉妃爱线通关标记",
+    "g.kan": "常磐华乃线通关标记",
+    "g.asu": "锦亚澄线通关标记",
+    "g.shi": "镰仓诗樱线通关标记"
+  },
+  "titleBgm": "sound\\bgm\\bgm37.ogg (titlebgm_title={\"bgm37\",\"bgm37\"})",
+  "defaultId": "default",
+  "switchMode": "main-visual-only",
+  "backgrounds": [
+    {
+      "id": "default",
+      "label": "主视觉",
+      "src": "/common/ui/title/title_default.png",
+      "unlockExpr": "true",
+      "unlockDesc": "主视觉标题背景（高清无损）",
+      "accentColor": "#1296db",
+      "buttonTint": "#f2faff",
+      "sourceAssets": [
+        "pc/ja/title/bg.png",
+        "pc/ja/title/char.png",
+        "pc/ja/title/logo.png"
+      ],
+      "bytes": 203140
+    }
+  ]
+}

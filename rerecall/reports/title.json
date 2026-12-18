@@ -1,0 +1,27 @@
+{
+  "sourceScript": "system/ui/title.lua + system/table/list_windows.tbl + system/table/list_windows_ja.tbl",
+  "originalFlags": {
+    "g.end": "龙闲莉莉子线通关标记（莉々子-ep2.ast eval: g.end=1）"
+  },
+  "titleBgm": "sound\\bgm\\bgm99.ogg (titlebgm_title={\"bgm99\",\"bgm99\"})",
+  "defaultId": "default",
+  "switchMode": "main-visual-only",
+  "backgrounds": [
+    {
+      "id": "default",
+      "label": "主视觉",
+      "src": "/common/ui/title/title_default.png",
+      "unlockExpr": "true",
+      "unlockDesc": "主视觉标题背景（高清无损）",
+      "accentColor": "#d84888",
+      "buttonTint": "#fff5f9",
+      "sourceAssets": [
+        "pc/ja/title/bg.png",
+        "pc/ja/title/char.png",
+        "pc/ja/title/waku.png",
+        "pc/ja/title/logo.png"
+      ],
+      "bytes": 111734
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "font": "HamidashiWatchText",
+  "source": "vfs:font/sourcehansans-medium.otf",
+  "desubroutinize": true,
+  "hinting": false,
+  "cffSubroutineCount": 0,
+  "codepoints": 3030,
+  "glyphs": 3030,
+  "missingChars": [],
+  "fontBytes": 589224,
+  "path": "/common/hamidashi-text.otf"
+}
