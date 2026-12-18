@@ -1,0 +1,165 @@
+{
+  "volumes": [
+    {
+      "id": "base",
+      "path": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\hamidashi.pfs",
+      "bytes": 1018901715,
+      "entries": 7125,
+      "overrodePrevious": 0
+    },
+    {
+      "id": "vol000",
+      "path": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\hamidashi.pfs.000",
+      "bytes": 577154189,
+      "entries": 5146,
+      "overrodePrevious": 0
+    },
+    {
+      "id": "vol001",
+      "path": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\hamidashi.pfs.001",
+      "bytes": 1924358739,
+      "entries": 15653,
+      "overrodePrevious": 0
+    },
+    {
+      "id": "vol002",
+      "path": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\hamidashi.pfs.002",
+      "bytes": 1156619647,
+      "entries": 657,
+      "overrodePrevious": 0
+    },
+    {
+      "id": "vol003",
+      "path": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\hamidashi.pfs.003",
+      "bytes": 1179140247,
+      "entries": 643,
+      "overrodePrevious": 0
+    },
+    {
+      "id": "vol010",
+      "path": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\补丁\\原版备份\\hamidashi.pfs.010",
+      "bytes": 314353752,
+      "entries": 1374,
+      "overrodePrevious": 1369
+    },
+    {
+      "id": "cn099",
+      "path": "e:\\Antigravity\\hamidashi-rw5\\probe\\hamidashi.pfs.099",
+      "bytes": 40744476,
+      "entries": 449,
+      "overrodePrevious": 444
+    }
+  ],
+  "mergedTotalFiles": 29234,
+  "mergedByVolumeWinner": {
+    "base": 5448,
+    "cn099": 449,
+    "vol002": 642,
+    "vol010": 1275,
+    "vol003": 637,
+    "vol000": 5145,
+    "vol001": 15638
+  },
+  "extensions": {
+    ".ogg": 15402,
+    ".png": 7870,
+    ".sli": 5647,
+    ".ast": 218,
+    ".lua": 57,
+    ".tbl": 14,
+    ".ipt": 11,
+    ".asb": 3,
+    ".rft": 2,
+    ".otf": 2,
+    ".dat": 2,
+    "<none>": 2,
+    ".ini": 2,
+    ".iet": 2
+  },
+  "scripts": {
+    "totalAst": 218,
+    "storyAst": 194,
+    "sceneAst": 21,
+    "systemAst": 3,
+    "routes": {
+      "あすみ": 36,
+      "共通": 66,
+      "妃愛": 33,
+      "華乃": 31,
+      "詩桜": 28
+    },
+    "totalAstBlocks": 32507,
+    "totalDialogueEntries": 32110,
+    "approxSelectNodes": 18,
+    "hSceneAstCount": 45
+  },
+  "r18": {
+    "hasR18": true,
+    "evidence": [
+      "hamidashi.pfs.010 mounted (1275 winning files)",
+      "45 H-scene AST scripts present",
+      "41 evmask PNGs & 744 *_h* event CG PNGs present"
+    ],
+    "includedInPort": true
+  },
+  "title": {
+    "bgmKey": "sound\\bgm\\bgm99.ogg",
+    "titleBgmConfig": "title_bgm={\"bgm99\",\"bgm99\"}",
+    "clearFlagsInTitleLua": [
+      "g.hiy",
+      "g.kan",
+      "g.asu",
+      "g.shi",
+      "gscr.clearflag",
+      "gscr.allclear"
+    ],
+    "cnTitleLogoSize": [
+      576,
+      534
+    ],
+    "cnTitleLogoVolume": "cn099"
+  },
+  "opening": {
+    "sourceWmv": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\movie\\omt2rs7.wmv",
+    "bytes": 180923029,
+    "durationSec": 89.69,
+    "videoStream": "wmv2 1920x1080 30fps",
+    "audioStream": "wmav2 48000Hz stereo 128kbps",
+    "testFrameSize": [
+      432,
+      243
+    ],
+    "testFramePath": "e:\\Antigravity\\hamidashi-rw5\\probe\\stop0_op_test.png"
+  },
+  "chineseSourceProof": {
+    "container": "hamidashi_cn.pfs (EVB\\0 -> aPLib 622 chunks -> PF6 hamidashi.pfs.099)",
+    "cnAstCount": 194,
+    "sampleLines_共通_01": [
+      {
+        "id": 1,
+        "speaker": "",
+        "text": "这什么鬼UP啊。"
+      },
+      {
+        "id": 2,
+        "speaker": "智宏",
+        "text": "「150抽连一个SSR都不出也太离谱了吧？」"
+      },
+      {
+        "id": 4,
+        "speaker": "",
+        "text": "看到哥哥10分钟不到就抽光了45000宝石，妹妹又给他买了42000宝石。"
+      },
+      {
+        "id": 5,
+        "speaker": "智宏",
+        "text": "「290抽一个限定角色都没有，这也歪的太过分了吧？」"
+      },
+      {
+        "id": 7,
+        "speaker": "智宏",
+        "text": "「今天下午就要开排名活动了……至少给我来一张带特攻的SSR啊……」"
+      }
+    ]
+  }
+}

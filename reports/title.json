@@ -1,0 +1,32 @@
+{
+  "sourceScript": "system/ui/title.lua + system/table/list_windows.tbl + system/table/list_windows_ja.tbl",
+  "originalFlags": {
+    "g.hiy": "和泉妃爱线通关标记（妃愛-ep.ast eval: g.hiy=1）",
+    "g.kan": "常磐华乃线通关标记（華乃-ep.ast eval: g.kan=1）",
+    "g.asu": "锦亚澄线通关标记（あすみ-ep.ast eval: g.asu=1）",
+    "g.shi": "镰仓诗樱线通关标记（詩桜-ep_02.ast eval: g.shi=1）",
+    "gscr.clearflag": "f1==1 or f2==1 or f3==1 or f4==1（解锁标题 EXTRA 按钮）",
+    "gscr.allclear": "f1==1 and f2==1 and f3==1 and f4==1（全通标记）"
+  },
+  "titleBgm": "sound\\bgm\\bgm99.ogg (title_bgm={\"bgm99\",\"bgm99\"})",
+  "defaultId": "default",
+  "switchMode": "main-visual-only",
+  "backgrounds": [
+    {
+      "id": "default",
+      "label": "主视觉",
+      "src": "/common/ui/title/title_default.png",
+      "unlockExpr": "true",
+      "unlockDesc": "主视觉标题背景（高清无损）",
+      "accentColor": "#e85d88",
+      "buttonTint": "#fff4f8",
+      "sourceAssets": [
+        "pc/ja/title/bg.png",
+        "pc/ja/title/char_s.png",
+        "pc/ja/title/char.png",
+        "pc/ja/title/logo.png"
+      ],
+      "bytes": 169624
+    }
+  ]
+}

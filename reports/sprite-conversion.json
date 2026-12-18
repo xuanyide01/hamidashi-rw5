@@ -1,0 +1,2415 @@
+{
+  "sourceStage": [
+    1280,
+    720
+  ],
+  "watchStage": [
+    432,
+    243
+  ],
+  "scale": 0.3375,
+  "bodyCount": 284,
+  "faceCount": 739,
+  "sampleMappings": {
+    "image\\fg\\hiy\\no\\hiy_nob0500.png+image\\fg\\hiy\\no\\b0055.png@0,0": {
+      "origBody": [
+        438,
+        69,
+        400,
+        1144
+      ],
+      "origFace": [
+        579,
+        176,
+        120,
+        84
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        148,
+        23,
+        135,
+        220
+      ],
+      "watchFace": [
+        195,
+        59,
+        40,
+        28
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_nob0500.png+image\\fg\\hiy\\no\\b0010.png@0,0": {
+      "origBody": [
+        438,
+        69,
+        400,
+        1144
+      ],
+      "origFace": [
+        577,
+        162,
+        128,
+        96
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        148,
+        23,
+        135,
+        220
+      ],
+      "watchFace": [
+        195,
+        55,
+        43,
+        32
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_nob0510.png+image\\fg\\hiy\\no\\b0045.png@0,0": {
+      "origBody": [
+        438,
+        69,
+        400,
+        1144
+      ],
+      "origFace": [
+        580,
+        139,
+        200,
+        128
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        148,
+        23,
+        135,
+        220
+      ],
+      "watchFace": [
+        196,
+        47,
+        68,
+        43
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_noa0500.png+image\\fg\\hiy\\no\\a0050.png@0,0": {
+      "origBody": [
+        441,
+        62,
+        424,
+        1144
+      ],
+      "origFace": [
+        577,
+        173,
+        120,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        149,
+        21,
+        143,
+        222
+      ],
+      "watchFace": [
+        195,
+        58,
+        40,
+        31
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_nob0500.png+image\\fg\\hiy\\no\\b0050.png@0,0": {
+      "origBody": [
+        438,
+        69,
+        400,
+        1144
+      ],
+      "origFace": [
+        580,
+        168,
+        120,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        148,
+        23,
+        135,
+        220
+      ],
+      "watchFace": [
+        196,
+        57,
+        40,
+        31
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_noa0500.png+image\\fg\\hiy\\no\\a0052.png@0,0": {
+      "origBody": [
+        441,
+        62,
+        424,
+        1144
+      ],
+      "origFace": [
+        577,
+        171,
+        120,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        149,
+        21,
+        143,
+        222
+      ],
+      "watchFace": [
+        195,
+        58,
+        40,
+        31
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_noa0510.png+image\\fg\\hiy\\no\\a0006.png@0,0": {
+      "origBody": [
+        441,
+        62,
+        432,
+        1144
+      ],
+      "origFace": [
+        577,
+        170,
+        120,
+        96
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        149,
+        21,
+        146,
+        222
+      ],
+      "watchFace": [
+        195,
+        57,
+        40,
+        32
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1b0500.png+image\\fg\\hiy\\z1\\b0053.png@0,0": {
+      "origBody": [
+        290,
+        42,
+        696,
+        2004
+      ],
+      "origFace": [
+        535,
+        214,
+        224,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        14,
+        235,
+        229
+      ],
+      "watchFace": [
+        181,
+        72,
+        76,
+        54
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1b0500.png+image\\fg\\hiy\\z1\\b0055.png@0,0": {
+      "origBody": [
+        290,
+        42,
+        696,
+        2004
+      ],
+      "origFace": [
+        538,
+        229,
+        208,
+        144
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        14,
+        235,
+        229
+      ],
+      "watchFace": [
+        182,
+        77,
+        70,
+        49
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0510.png+image\\fg\\hiy\\z1\\a0041.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        752,
+        2000
+      ],
+      "origFace": [
+        531,
+        223,
+        208,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        254,
+        234
+      ],
+      "watchFace": [
+        179,
+        75,
+        70,
+        54
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0500.png+image\\fg\\hiy\\z1\\a0054.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        736,
+        2000
+      ],
+      "origFace": [
+        531,
+        237,
+        200,
+        144
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        248,
+        234
+      ],
+      "watchFace": [
+        179,
+        80,
+        68,
+        49
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_nob0500.png+image\\fg\\hiy\\no\\b0053.png@0,0": {
+      "origBody": [
+        438,
+        69,
+        400,
+        1144
+      ],
+      "origFace": [
+        578,
+        167,
+        128,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        148,
+        23,
+        135,
+        220
+      ],
+      "watchFace": [
+        195,
+        56,
+        43,
+        31
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_noa0510.png+image\\fg\\hiy\\no\\a0052.png@0,0": {
+      "origBody": [
+        441,
+        62,
+        432,
+        1144
+      ],
+      "origFace": [
+        577,
+        171,
+        120,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        149,
+        21,
+        146,
+        222
+      ],
+      "watchFace": [
+        195,
+        58,
+        40,
+        31
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0500.png+image\\fg\\hiy\\z1\\a0010.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        736,
+        2000
+      ],
+      "origFace": [
+        531,
+        205,
+        208,
+        176
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        248,
+        234
+      ],
+      "watchFace": [
+        179,
+        69,
+        70,
+        59
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0500.png+image\\fg\\hiy\\z1\\a0002.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        736,
+        2000
+      ],
+      "origFace": [
+        531,
+        215,
+        208,
+        168
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        248,
+        234
+      ],
+      "watchFace": [
+        179,
+        73,
+        70,
+        57
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1b0500.png+image\\fg\\hiy\\z1\\b0052.png@0,0": {
+      "origBody": [
+        290,
+        42,
+        696,
+        2004
+      ],
+      "origFace": [
+        535,
+        214,
+        224,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        14,
+        235,
+        229
+      ],
+      "watchFace": [
+        181,
+        72,
+        76,
+        54
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0500.png+image\\fg\\hiy\\z1\\a0052.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        736,
+        2000
+      ],
+      "origFace": [
+        531,
+        218,
+        208,
+        164
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        248,
+        234
+      ],
+      "watchFace": [
+        179,
+        74,
+        70,
+        55
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0500.png+image\\fg\\hiy\\z1\\a0028.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        736,
+        2000
+      ],
+      "origFace": [
+        531,
+        235,
+        200,
+        148
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        248,
+        234
+      ],
+      "watchFace": [
+        179,
+        79,
+        68,
+        50
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0500.png+image\\fg\\hiy\\z1\\a0050.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        736,
+        2000
+      ],
+      "origFace": [
+        531,
+        221,
+        200,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        248,
+        234
+      ],
+      "watchFace": [
+        179,
+        75,
+        68,
+        54
+      ]
+    },
+    "image\\fg\\hiy\\no\\hiy_noa0500.png+image\\fg\\hiy\\no\\a0053.png@0,0": {
+      "origBody": [
+        441,
+        62,
+        424,
+        1144
+      ],
+      "origFace": [
+        577,
+        171,
+        120,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        149,
+        21,
+        143,
+        222
+      ],
+      "watchFace": [
+        195,
+        58,
+        40,
+        31
+      ]
+    },
+    "image\\fg\\asu\\no\\asu_noa0600.png+image\\fg\\asu\\no\\a0020f.png@0,0": {
+      "origBody": [
+        479,
+        105,
+        320,
+        1100
+      ],
+      "origFace": [
+        582,
+        200,
+        112,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        162,
+        35,
+        108,
+        208
+      ],
+      "watchFace": [
+        196,
+        68,
+        38,
+        31
+      ]
+    },
+    "image\\fg\\asu\\no\\asu_noa0610.png+image\\fg\\asu\\no\\a0002f.png@0,0": {
+      "origBody": [
+        479,
+        105,
+        352,
+        1100
+      ],
+      "origFace": [
+        579,
+        194,
+        112,
+        96
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        162,
+        35,
+        119,
+        208
+      ],
+      "watchFace": [
+        195,
+        65,
+        38,
+        32
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0002.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        535,
+        198,
+        216,
+        172
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        67,
+        73,
+        58
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0021.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        208,
+        208,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        70,
+        70,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0030.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        544,
+        213,
+        200,
+        156
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        184,
+        72,
+        68,
+        53
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0009.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        521,
+        194,
+        200,
+        172
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        176,
+        65,
+        68,
+        58
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0023.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        527,
+        205,
+        192,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        178,
+        69,
+        65,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0012.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        208,
+        208,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        70,
+        70,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0038.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        528,
+        207,
+        192,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        178,
+        70,
+        65,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0510.png+image\\fg\\asu\\z1\\a0020.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        616,
+        1916
+      ],
+      "origFace": [
+        528,
+        207,
+        192,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        208,
+        227
+      ],
+      "watchFace": [
+        178,
+        70,
+        65,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0510.png+image\\fg\\asu\\z1\\a0002.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        616,
+        1916
+      ],
+      "origFace": [
+        525,
+        198,
+        200,
+        168
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        208,
+        227
+      ],
+      "watchFace": [
+        177,
+        67,
+        68,
+        57
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0019.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        208,
+        208,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        70,
+        70,
+        54
+      ]
+    },
+    "image\\fg\\asu\\no\\asu_noa0500.png+image\\fg\\asu\\no\\a0002.png@0,0": {
+      "origBody": [
+        479,
+        108,
+        320,
+        1096
+      ],
+      "origFace": [
+        579,
+        194,
+        112,
+        96
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        162,
+        36,
+        108,
+        207
+      ],
+      "watchFace": [
+        195,
+        65,
+        38,
+        32
+      ]
+    },
+    "image\\fg\\asu\\no\\asu_noa0510.png+image\\fg\\asu\\no\\a0038.png@0,0": {
+      "origBody": [
+        479,
+        108,
+        352,
+        1096
+      ],
+      "origFace": [
+        582,
+        200,
+        112,
+        92
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        162,
+        36,
+        119,
+        207
+      ],
+      "watchFace": [
+        196,
+        68,
+        38,
+        31
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0002.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        535,
+        198,
+        216,
+        172
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        67,
+        73,
+        58
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0008.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        534,
+        193,
+        216,
+        176
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        180,
+        65,
+        73,
+        59
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0003.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        520,
+        185,
+        200,
+        180
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        176,
+        62,
+        68,
+        61
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0010.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        516,
+        186,
+        208,
+        180
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        174,
+        63,
+        70,
+        61
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0038.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        208,
+        208,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        70,
+        70,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0001.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        535,
+        200,
+        216,
+        168
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        68,
+        73,
+        57
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0003.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        535,
+        197,
+        216,
+        172
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        66,
+        73,
+        58
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0023.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        205,
+        208,
+        164
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        69,
+        70,
+        55
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0014.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        528,
+        207,
+        192,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        178,
+        70,
+        65,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0020h.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        528,
+        207,
+        224,
+        164
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        178,
+        70,
+        76,
+        55
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0052.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        535,
+        200,
+        216,
+        168
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        68,
+        73,
+        57
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0022.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        205,
+        208,
+        164
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        69,
+        70,
+        55
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0510.png+image\\fg\\asu\\z1\\a0008h.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        616,
+        1916
+      ],
+      "origFace": [
+        516,
+        186,
+        240,
+        184
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        208,
+        227
+      ],
+      "watchFace": [
+        174,
+        63,
+        81,
+        62
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0510.png+image\\fg\\asu\\z2\\b0012h.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        516,
+        224,
+        304,
+        224
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        174,
+        76,
+        103,
+        76
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0500.png+image\\fg\\asu\\z2\\b0038h.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        516,
+        224,
+        304,
+        224
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        174,
+        76,
+        103,
+        76
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0510.png+image\\fg\\asu\\z2\\a0019.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        880,
+        2736
+      ],
+      "origFace": [
+        491,
+        218,
+        272,
+        224
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        297,
+        243
+      ],
+      "watchFace": [
+        166,
+        74,
+        92,
+        76
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0500.png+image\\fg\\asu\\z2\\a0002.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        792,
+        2736
+      ],
+      "origFace": [
+        485,
+        204,
+        280,
+        240
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        267,
+        243
+      ],
+      "watchFace": [
+        164,
+        69,
+        94,
+        81
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0510.png+image\\fg\\asu\\z2\\a0053.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        880,
+        2736
+      ],
+      "origFace": [
+        481,
+        204,
+        288,
+        240
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        297,
+        243
+      ],
+      "watchFace": [
+        162,
+        69,
+        97,
+        81
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0500.png+image\\fg\\asu\\z2\\b0052.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        513,
+        213,
+        304,
+        240
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        173,
+        72,
+        103,
+        81
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0510.png+image\\fg\\asu\\z1\\a0022.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        616,
+        1916
+      ],
+      "origFace": [
+        527,
+        205,
+        192,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        208,
+        227
+      ],
+      "watchFace": [
+        178,
+        69,
+        65,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0004.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        522,
+        197,
+        200,
+        168
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        176,
+        66,
+        68,
+        57
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0510.png+image\\fg\\asu\\z1\\a0038.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        616,
+        1916
+      ],
+      "origFace": [
+        528,
+        207,
+        192,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        208,
+        227
+      ],
+      "watchFace": [
+        178,
+        70,
+        65,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0020.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        208,
+        208,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        70,
+        70,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0019.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        208,
+        208,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        70,
+        70,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1a0500.png+image\\fg\\asu\\z1\\a0020.png@0,0": {
+      "origBody": [
+        349,
+        46,
+        552,
+        1916
+      ],
+      "origFace": [
+        528,
+        207,
+        192,
+        160
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        118,
+        16,
+        186,
+        227
+      ],
+      "watchFace": [
+        178,
+        70,
+        65,
+        54
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0500.png+image\\fg\\asu\\z2\\b0038.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        516,
+        224,
+        304,
+        228
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        174,
+        76,
+        103,
+        77
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0500.png+image\\fg\\asu\\z2\\b0002.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        513,
+        210,
+        304,
+        244
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        173,
+        71,
+        103,
+        82
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0510.png+image\\fg\\asu\\z2\\a0020.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        880,
+        2736
+      ],
+      "origFace": [
+        491,
+        218,
+        272,
+        224
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        297,
+        243
+      ],
+      "watchFace": [
+        166,
+        74,
+        92,
+        76
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0500.png+image\\fg\\asu\\z2\\a0052.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        792,
+        2736
+      ],
+      "origFace": [
+        481,
+        204,
+        288,
+        240
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        267,
+        243
+      ],
+      "watchFace": [
+        162,
+        69,
+        97,
+        81
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0510.png+image\\fg\\asu\\z2\\a0002.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        880,
+        2736
+      ],
+      "origFace": [
+        485,
+        204,
+        280,
+        240
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        297,
+        243
+      ],
+      "watchFace": [
+        164,
+        69,
+        94,
+        81
+      ]
+    },
+    "image\\fg\\asu\\no\\asu_noa0510.png+image\\fg\\asu\\no\\a0053.png@0,0": {
+      "origBody": [
+        479,
+        108,
+        352,
+        1096
+      ],
+      "origFace": [
+        578,
+        194,
+        112,
+        96
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        162,
+        36,
+        119,
+        207
+      ],
+      "watchFace": [
+        195,
+        65,
+        38,
+        32
+      ]
+    },
+    "image\\fg\\asu\\no\\asu_nob0500.png+image\\fg\\asu\\no\\b0009.png@0,0": {
+      "origBody": [
+        500,
+        104,
+        304,
+        1088
+      ],
+      "origFace": [
+        590,
+        184,
+        128,
+        108
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        169,
+        35,
+        103,
+        208
+      ],
+      "watchFace": [
+        199,
+        62,
+        43,
+        36
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0510.png+image\\fg\\hiy\\z1\\a0003.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        752,
+        2000
+      ],
+      "origFace": [
+        531,
+        217,
+        208,
+        164
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        254,
+        234
+      ],
+      "watchFace": [
+        179,
+        73,
+        70,
+        55
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1b0510.png+image\\fg\\hiy\\z1\\b0054.png@0,0": {
+      "origBody": [
+        290,
+        42,
+        696,
+        2004
+      ],
+      "origFace": [
+        538,
+        229,
+        208,
+        144
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        14,
+        235,
+        229
+      ],
+      "watchFace": [
+        182,
+        77,
+        70,
+        49
+      ]
+    },
+    "image\\fg\\hiy\\z1\\hiy_z1a0500.png+image\\fg\\hiy\\z1\\a0055.png@0,0": {
+      "origBody": [
+        293,
+        27,
+        736,
+        2000
+      ],
+      "origFace": [
+        531,
+        237,
+        200,
+        144
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        99,
+        9,
+        248,
+        234
+      ],
+      "watchFace": [
+        179,
+        80,
+        68,
+        49
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0500.png+image\\fg\\asu\\z1\\b0012h.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        537,
+        208,
+        208,
+        156
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        70,
+        70,
+        53
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0510.png+image\\fg\\asu\\z2\\a0022.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        880,
+        2736
+      ],
+      "origFace": [
+        488,
+        215,
+        280,
+        228
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        297,
+        243
+      ],
+      "watchFace": [
+        165,
+        73,
+        94,
+        77
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0500.png+image\\fg\\asu\\z2\\a0038.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        792,
+        2736
+      ],
+      "origFace": [
+        491,
+        218,
+        272,
+        224
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        267,
+        243
+      ],
+      "watchFace": [
+        166,
+        74,
+        92,
+        76
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0510.png+image\\fg\\asu\\z2\\b0001.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        513,
+        213,
+        304,
+        240
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        173,
+        72,
+        103,
+        81
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0510.png+image\\fg\\asu\\z2\\a0052.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        880,
+        2736
+      ],
+      "origFace": [
+        481,
+        204,
+        288,
+        240
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        297,
+        243
+      ],
+      "watchFace": [
+        162,
+        69,
+        97,
+        81
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0510.png+image\\fg\\asu\\z2\\b0008.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        512,
+        203,
+        304,
+        252
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        173,
+        69,
+        103,
+        85
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2b0500.png+image\\fg\\asu\\z2\\b0010.png@0,0": {
+      "origBody": [
+        289,
+        -11,
+        760,
+        2716
+      ],
+      "origFace": [
+        512,
+        203,
+        304,
+        252
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        98,
+        0,
+        256,
+        243
+      ],
+      "watchFace": [
+        173,
+        69,
+        103,
+        85
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0500.png+image\\fg\\asu\\z2\\a0008h.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        792,
+        2736
+      ],
+      "origFace": [
+        473,
+        188,
+        336,
+        260
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        267,
+        243
+      ],
+      "watchFace": [
+        160,
+        63,
+        113,
+        88
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0510.png+image\\fg\\asu\\z2\\a0019h.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        880,
+        2736
+      ],
+      "origFace": [
+        491,
+        218,
+        320,
+        232
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        297,
+        243
+      ],
+      "watchFace": [
+        166,
+        74,
+        108,
+        78
+      ]
+    },
+    "image\\fg\\asu\\z2\\asu_z2a0500.png+image\\fg\\asu\\z2\\a0038h.png@0,0": {
+      "origBody": [
+        234,
+        -12,
+        792,
+        2736
+      ],
+      "origFace": [
+        491,
+        218,
+        320,
+        232
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        79,
+        0,
+        267,
+        243
+      ],
+      "watchFace": [
+        166,
+        74,
+        108,
+        78
+      ]
+    },
+    "image\\fg\\asu\\z1\\asu_z1b0510.png+image\\fg\\asu\\z1\\b0001.png@0,0": {
+      "origBody": [
+        378,
+        43,
+        528,
+        1904
+      ],
+      "origFace": [
+        535,
+        200,
+        216,
+        168
+      ],
+      "tagOffset": [
+        0,
+        0
+      ],
+      "watchBody": [
+        128,
+        15,
+        178,
+        228
+      ],
+      "watchFace": [
+        181,
+        68,
+        73,
+        57
+      ]
+    }
+  }
+}

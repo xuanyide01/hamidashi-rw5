@@ -1,0 +1,44 @@
+{
+  "file": "com.antigravity.hamidashi.rw5.debug.0.1.0.rpk",
+  "version": "0.1.0",
+  "bytes": 23640529,
+  "expandedBytes": 28726933,
+  "entries": 3108,
+  "sha256": "b88eef02f862ac332eb594c206920eaa8ea3a535ae617d41e60592cc6660fba8",
+  "certificateSha256": "4e8e1ee24968b0dad6d0956a7e14d848b38b22a203f39c389a45d8737bdc4585",
+  "zipCRCValid": true,
+  "outerSignatureValid": true,
+  "innerSignatureValid": true,
+  "allFileDigestsValid": true,
+  "signedFiles": 3055,
+  "commonFilesMatchSource": true,
+  "decodedImages": 2695,
+  "fontCoverageStrings": 137836,
+  "fontMissingGlyphs": 0,
+  "fontCffSubroutines": 0,
+  "circularIcon": true,
+  "opusHeadersValid": true,
+  "galleryTabs": [
+    [
+      "hiy",
+      22
+    ],
+    [
+      "kan",
+      21
+    ],
+    [
+      "asu",
+      21
+    ],
+    [
+      "shi",
+      22
+    ],
+    [
+      "com",
+      7
+    ]
+  ],
+  "physicalDeviceTested": false
+}

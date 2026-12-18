@@ -1,0 +1,25 @@
+{
+  "tracks": [
+    {
+      "id": "title-bgm",
+      "title": "标题曲 (OP Inst / bgm99)",
+      "archiveSource": "sound\\bgm\\bgm99.ogg",
+      "path": "/common/title-bgm.opus",
+      "bitrate": "40k",
+      "durationMs": 76060,
+      "sourceBytes": 3789839,
+      "bytes": 345364
+    },
+    {
+      "id": "opening-bgm",
+      "title": "OP 主题曲 (omt2rs7.wmv)",
+      "archiveSource": "movie/omt2rs7.wmv",
+      "path": "/common/opening-bgm.opus",
+      "bitrate": "40k",
+      "durationMs": 89610,
+      "sourceBytes": 180923029,
+      "bytes": 433028
+    }
+  ],
+  "totalBytes": 778392
+}

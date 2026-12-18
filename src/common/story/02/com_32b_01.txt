@@ -1,0 +1,1 @@
+[{"p":[["/common/images/sp/b/shi/shi_z1b0210.png",270,234,70,9,"诗桜",1,"/common/images/sp/f/shi/b0001h.png",86,62,179,65]],"t":"回家之后，为了巩固今天的学习内容，努力复习吧……。","c":"温泉关战役","b":"/common/images/bg/bg011_2_b.jpg"}]

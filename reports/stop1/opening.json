@@ -1,0 +1,13 @@
+{
+  "sourceMovie": "movie/omt2rs7.wmv",
+  "method": "deduplicated-keyframes-cue-sync",
+  "fps": 5,
+  "width": 432,
+  "height": 243,
+  "durationMs": 89690,
+  "sampledFrames": 448,
+  "keyframeCount": 435,
+  "skippedStaticFrames": 13,
+  "totalBytes": 3854371,
+  "jpegQuality": 30
+}

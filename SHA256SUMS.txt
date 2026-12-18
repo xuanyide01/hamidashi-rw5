@@ -1,0 +1,2 @@
+b88eef02f862ac332eb594c206920eaa8ea3a535ae617d41e60592cc6660fba8  hamidashi-rw5-v0.1.0.rpk
+b88eef02f862ac332eb594c206920eaa8ea3a535ae617d41e60592cc6660fba8  hamidashi-rw5-v0.1.0.bin

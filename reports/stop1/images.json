@@ -1,0 +1,61 @@
+{
+  "sceneBox": [
+    432,
+    286
+  ],
+  "bgQuality": 20,
+  "spritePaletteColors": 256,
+  "specialBackdropsBytes": 1862,
+  "categories": {
+    "bg": {
+      "count": 70,
+      "bytes": 462933,
+      "maxSize": [
+        432,
+        243
+      ]
+    },
+    "ev": {
+      "count": 1086,
+      "bytes": 8276626,
+      "maxSize": [
+        432,
+        243
+      ]
+    },
+    "sd": {
+      "count": 55,
+      "bytes": 518830,
+      "maxSize": [
+        432,
+        243
+      ]
+    },
+    "cg": {
+      "count": 13,
+      "bytes": 53210,
+      "maxSize": [
+        432,
+        243
+      ]
+    },
+    "fg_body": {
+      "count": 284,
+      "bytes": 4425562,
+      "maxSize": [
+        402,
+        243
+      ]
+    },
+    "fg_face": {
+      "count": 739,
+      "bytes": 1930442,
+      "maxSize": [
+        127,
+        107
+      ]
+    }
+  },
+  "totalImages": 2249,
+  "totalBytes": 15669465
+}

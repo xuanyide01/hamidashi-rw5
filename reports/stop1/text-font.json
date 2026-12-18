@@ -1,0 +1,12 @@
+{
+  "font": "HamidashiWatchText",
+  "source": "I:\\galgame\\游戏本体\\常轨脱离Creative\\ハミダシクリエイティブ\\补丁\\汉化补丁1.1\\正式版1.1\\font\\sourcehansans-medium.otf",
+  "desubroutinize": true,
+  "hinting": false,
+  "cffSubroutineCount": 0,
+  "codepoints": 3500,
+  "glyphs": 3501,
+  "missingChars": [],
+  "fontBytes": 1445312,
+  "path": "/common/hamidashi-text.otf"
+}

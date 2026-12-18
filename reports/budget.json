@@ -1,0 +1,64 @@
+{
+  "capBytes": 25000000,
+  "entryCap": 4100,
+  "breakdown": {
+    "backgrounds": {
+      "count": 72,
+      "bytes": 464795
+    },
+    "eventCGs": {
+      "count": 1086,
+      "bytes": 8276626
+    },
+    "sdCGs": {
+      "count": 55,
+      "bytes": 518830
+    },
+    "otherCGs": {
+      "count": 13,
+      "bytes": 53210
+    },
+    "spriteBodies": {
+      "count": 284,
+      "bytes": 4425562
+    },
+    "spriteFaces": {
+      "count": 739,
+      "bytes": 1930442
+    },
+    "uiAssetsAndLogo": {
+      "count": 11,
+      "bytes": 255019
+    },
+    "storyAndGraphRaw": {
+      "count": 353,
+      "bytes": 6514426,
+      "estimatedZipBytes": 2605770
+    },
+    "subsetFont": {
+      "count": 1,
+      "bytes": 1445312
+    },
+    "titleBgm_bgm99": {
+      "count": 1,
+      "bytes": 345364
+    },
+    "openingVideoAndAudio": {
+      "count": 437,
+      "bytes": 4294833
+    },
+    "estimatedCodeAndZipOverhead": {
+      "bytes": 320000
+    }
+  },
+  "estimatedRawTotalBytes": 28844419,
+  "estimatedZipTotalBytes": 24935763,
+  "estimatedEntries": 3077,
+  "withinByteCapEst": true,
+  "withinEntryCap": true,
+  "degradeOrderIfExceeded": [
+    "1. OP frames (6fps q56 -> q42 / 5fps)",
+    "2. BG/EV/SD JPEG quality (q26 -> q22)",
+    "3. Sprite palette quantization (256-color -> 128-color RGBA palette)"
+  ]
+}
